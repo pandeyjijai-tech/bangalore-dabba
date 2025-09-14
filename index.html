@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bangalore Dabba - Your Kitchen, Our Transparency</title>
+    <meta name="description" content="Home-cooked meals delivered with complete transparency. See exactly how your food is made, from our kitchen to your doorstep.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__container">
+                <div class="nav__logo">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/a3648095-bf5e-4490-948c-ff50e0512d36.png" alt="The Bangalore Dabba" class="nav__logo-img">
+                    <span class="nav__logo-text">The Bangalore Dabba</span>
+                </div>
+                
+                <div class="nav__menu" id="nav-menu">
+                    <a href="#home" class="nav__link">Home</a>
+                    <a href="#about" class="nav__link">About Us</a>
+                    <a href="#menu" class="nav__link">Menu</a>
+                    <a href="#pricing" class="nav__link">Pricing</a>
+                    <a href="#contact" class="nav__link">Contact</a>
+                </div>
+                
+                <div class="nav__actions">
+                    <button class="btn btn--primary nav__cta">Start Your Trial - ₹99</button>
+                    <button class="nav__toggle" id="nav-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Your Kitchen, Our Transparency</h1>
+                    <p class="hero__subtitle">Home-cooked meals delivered with complete transparency. See exactly how your food is made, from our kitchen to your doorstep.</p>
+                    
+                    <div class="hero__actions">
+                        <button class="btn btn--primary btn--lg hero__cta-primary">Try 2 Meals for ₹99</button>
+                        <button class="btn btn--outline btn--lg hero__cta-secondary">Watch Sample Videos</button>
+                    </div>
+                </div>
+                
+                <div class="hero__video">
+                    <div class="video-placeholder">
+                        <div class="video-placeholder__icon">📹</div>
+                        <p>Daily Meal Prep Videos</p>
+                        <span class="status status--info">Coming Soon: Live Streaming</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Watch Your Meal Being Made Section -->
+        <section id="about" class="meal-prep">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Watch Your Meal Being Made</h2>
+                    <p>Every meal comes with its cooking video - see exactly how it's prepared</p>
+                </div>
+                
+                <div class="meal-prep__content">
+                    <!-- Left Half: Carousel -->
+                    <div class="meal-prep__carousel">
+                        <div class="carousel-container">
+                            <div class="carousel-slides" id="transparency-carousel">
+                                <div class="carousel-slide active">
+                                    <div class="feature-card">
+                                        <div class="feature-card__icon">🥬</div>
+                                        <h3>Fresh Ingredients Daily</h3>
+                                        <p>We source fresh vegetables and spices every morning from local markets</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="carousel-slide">
+                                    <div class="feature-card">
+                                        <div class="feature-card__icon">👩‍🍳</div>
+                                        <h3>Traditional Cooking Methods</h3>
+                                        <p>Time-tested recipes prepared with authentic techniques and love</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="carousel-slide">
+                                    <div class="feature-card">
+                                        <div class="feature-card__icon">✨</div>
+                                        <h3>Hygienic Kitchen Standards</h3>
+                                        <p>FSSAI certified kitchen with highest hygiene and safety standards</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="carousel-dots">
+                                <button class="carousel-dot active" data-slide="0"></button>
+                                <button class="carousel-dot" data-slide="1"></button>
+                                <button class="carousel-dot" data-slide="2"></button>
+                            </div>
+                        </div>
+                        
+                        <div class="coming-soon-badge">
+                            <span class="badge-icon">🔴</span>
+                            <span>Live Kitchen Streaming - Coming Soon for our 100+ customers!</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Half: Video Player -->
+                    <div class="meal-prep__video">
+                        <div class="video-container">
+                            <div class="video-player">
+                                <div class="video-thumbnail">
+                                    <div class="play-button" id="play-sample-video">
+                                        <span>▶</span>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <h4>Watch How We Make Today's Dal Tadka</h4>
+                                        <p>2:45 mins - Complete cooking process</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="video-info">
+                                <h4>Sample Meal Prep Video</h4>
+                                <p>See the complete process from fresh ingredients to your delicious meal</p>
+                                <button class="btn btn--outline btn--sm">Watch Sample Videos</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Today's Menu & Meet Your Chef Section -->
+        <section id="menu" class="menu-chef">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Today's Menu & Meet Your Chef</h2>
+                    <p>Fresh daily menus crafted by our experienced chefs</p>
+                </div>
+                
+                <div class="menu-chef__content">
+                    <!-- Left Half: Menu Carousel -->
+                    <div class="menu-chef__menu">
+                        <div class="carousel-container">
+                            <div class="carousel-slides" id="menu-carousel">
+                                <div class="carousel-slide active">
+                                    <div class="menu-card">
+                                        <div class="menu-card__header">
+                                            <h3>Today - Monday</h3>
+                                            <span class="menu-date">September 13, 2025</span>
+                                        </div>
+                                        
+                                        <div class="menu-card__items">
+                                            <div class="menu-item">Soft Rotis (2 pcs)</div>
+                                            <div class="menu-item">Jeera Rice (1 bowl)</div>
+                                            <div class="menu-item">Dal Tadka (1 bowl)</div>
+                                            <div class="menu-item">Aloo Gobi Masala</div>
+                                            <div class="menu-item">Cucumber Raita & Pickle</div>
+                                        </div>
+                                        
+                                        <div class="menu-card__details">
+                                            <div class="key-ingredients">
+                                                <h4>Key Ingredients:</h4>
+                                                <p>Basmati Rice, Toor Dal, Fresh Potatoes, Cauliflower, Cumin Seeds</p>
+                                            </div>
+                                            <div class="chef-signature">
+                                                <span>👩‍🍳</span>
+                                                <p>Chef Priya's specialty - perfectly spiced Aloo Gobi</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="carousel-slide">
+                                    <div class="menu-card">
+                                        <div class="menu-card__header">
+                                            <h3>Tomorrow - Tuesday</h3>
+                                            <span class="menu-date">September 14, 2025</span>
+                                        </div>
+                                        
+                                        <div class="menu-card__items">
+                                            <div class="menu-item">Phulkas (2 pcs)</div>
+                                            <div class="menu-item">Curd Rice (1 bowl)</div>
+                                            <div class="menu-item">Sambar (1 bowl)</div>
+                                            <div class="menu-item">Bhindi Fry</div>
+                                            <div class="menu-item">Coconut Chutney & Papad</div>
+                                        </div>
+                                        
+                                        <div class="menu-card__details">
+                                            <div class="key-ingredients">
+                                                <h4>Key Ingredients:</h4>
+                                                <p>South Indian Rice, Fresh Curd, Sambar Dal, Fresh Okra, Coconut</p>
+                                            </div>
+                                            <div class="chef-signature">
+                                                <span>👨‍🍳</span>
+                                                <p>Chef Rajesh's authentic South Indian sambar recipe</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="carousel-dots">
+                                <button class="carousel-dot active" data-slide="0"></button>
+                                <button class="carousel-dot" data-slide="1"></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Half: Know Your Chef -->
+                    <div class="menu-chef__chef">
+                        <div class="chef-section">
+                            <div class="chef-video">
+                                <div class="video-player">
+                                    <div class="video-thumbnail chef-video-thumb">
+                                        <div class="play-button" id="play-chef-video">
+                                            <span>▶</span>
+                                        </div>
+                                        <div class="chef-overlay">
+                                            <div class="chef-avatar">CP</div>
+                                            <h4>Meet Chef Priya</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="chef-info">
+                                <div class="chef-header">
+                                    <h3>Chef Priya Sharma</h3>
+                                    <p class="chef-experience">12 years of home cooking expertise</p>
+                                </div>
+                                
+                                <div class="chef-specialties">
+                                    <h4>Specialties:</h4>
+                                    <div class="specialty-tags">
+                                        <span class="specialty-tag">North Indian Cuisine</span>
+                                        <span class="specialty-tag">Healthy Traditional Cooking</span>
+                                        <span class="specialty-tag">Family Recipes</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="chef-message">
+                                    <blockquote>
+                                        "I cook every meal as if it's for my own family. Your health and satisfaction is my priority."
+                                    </blockquote>
+                                    <cite>- Chef Priya</cite>
+                                </div>
+                                
+                                <div class="chef-background">
+                                    <p>Born and raised in Punjab, trained in traditional cooking by my grandmother</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eco-Friendly Dabba System -->
+        <section class="eco-system">
+            <div class="container">
+                <div class="eco-system__content">
+                    <div class="eco-system__info">
+                        <h2>Sustainable Packaging, Zero Waste</h2>
+                        <p>Our innovative 2-dabba rotation system eliminates plastic waste while keeping your meals fresh and hot.</p>
+                        
+                        <div class="eco-features">
+                            <div class="eco-feature">
+                                <span class="eco-feature__number">01</span>
+                                <div class="eco-feature__content">
+                                    <h4>Reusable Steel Dabbas</h4>
+                                    <p>High-quality stainless steel containers</p>
+                                </div>
+                            </div>
+                            
+                            <div class="eco-feature">
+                                <span class="eco-feature__number">02</span>
+                                <div class="eco-feature__content">
+                                    <h4>2-Dabba Rotation</h4>
+                                    <p>While you eat from one, we prepare the next</p>
+                                </div>
+                            </div>
+                            
+                            <div class="eco-feature">
+                                <span class="eco-feature__number">03</span>
+                                <div class="eco-feature__content">
+                                    <h4>Zero Plastic Waste</h4>
+                                    <p>Completely eliminate single-use packaging</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="eco-system__visual">
+                        <div class="dabba-cycle">
+                            <div class="dabba-step">🥘</div>
+                            <div class="dabba-arrow">→</div>
+                            <div class="dabba-step">🚚</div>
+                            <div class="dabba-arrow">→</div>
+                            <div class="dabba-step">🍽️</div>
+                            <div class="dabba-arrow">→</div>
+                            <div class="dabba-step">♻️</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Simple, Transparent Pricing</h2>
+                    <p>Choose the plan that works best for you</p>
+                </div>
+                
+                <div class="pricing__cards">
+                    <div class="pricing__card pricing__card--featured">
+                        <div class="pricing__card-header">
+                            <span class="pricing__badge">BEST VALUE</span>
+                            <h3>Trial Pack</h3>
+                            <div class="pricing__price">
+                                <span class="pricing__currency">₹</span>
+                                <span class="pricing__amount">99</span>
+                            </div>
+                            <p class="pricing__description">Perfect to try our service</p>
+                        </div>
+                        <div class="pricing__card-body">
+                            <ul class="pricing__features">
+                                <li>2 complete meals</li>
+                                <li>Medium thali size</li>
+                                <li>Free dabba provided</li>
+                                <li>24/7 customer support</li>
+                            </ul>
+                            <button class="btn btn--primary btn--full-width">Start Trial Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <div class="pricing__card-header">
+                            <h3>Medium Thali</h3>
+                            <div class="pricing__price">
+                                <span class="pricing__currency">₹</span>
+                                <span class="pricing__amount">180</span>
+                            </div>
+                            <p class="pricing__description">Perfect portion for most people</p>
+                        </div>
+                        <div class="pricing__card-body">
+                            <ul class="pricing__features">
+                                <li>2 roti/chapati</li>
+                                <li>1 bowl rice</li>
+                                <li>1 bowl dal</li>
+                                <li>1 sabji</li>
+                                <li>Salad/pickle</li>
+                            </ul>
+                            <button class="btn btn--outline btn--full-width">Choose Plan</button>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <div class="pricing__card-header">
+                            <h3>Large Thali</h3>
+                            <div class="pricing__price">
+                                <span class="pricing__currency">₹</span>
+                                <span class="pricing__amount">200</span>
+                            </div>
+                            <p class="pricing__description">For those with bigger appetites</p>
+                        </div>
+                        <div class="pricing__card-body">
+                            <ul class="pricing__features">
+                                <li>3 roti/chapati</li>
+                                <li>1.5 bowl rice</li>
+                                <li>More dal & sabji</li>
+                                <li>Salad/pickle</li>
+                                <li>Extra portions</li>
+                            </ul>
+                            <button class="btn btn--outline btn--full-width">Choose Plan</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pricing__subscriptions">
+                    <h3>Subscription Plans</h3>
+                    <div class="subscription-options">
+                        <div class="subscription-option">
+                            <span class="subscription-name">Weekly</span>
+                            <span class="subscription-discount">5% off</span>
+                        </div>
+                        <div class="subscription-option">
+                            <span class="subscription-name">Bi-weekly</span>
+                            <span class="subscription-discount">8% off</span>
+                        </div>
+                        <div class="subscription-option">
+                            <span class="subscription-name">Monthly</span>
+                            <span class="subscription-discount">12% off</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-choose">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose The Bangalore Dabba?</h2>
+                </div>
+                
+                <div class="why-choose__grid">
+                    <div class="why-choose__item">
+                        <div class="why-choose__icon">🎥</div>
+                        <h3>Complete Transparency</h3>
+                        <p>Daily videos of your meal preparation - nothing hidden, everything shown</p>
+                    </div>
+                    
+                    <div class="why-choose__item">
+                        <div class="why-choose__icon">🔄</div>
+                        <h3>No Repetition Policy</h3>
+                        <p>14 days of unique meals - variety that keeps your taste buds excited</p>
+                    </div>
+                    
+                    <div class="why-choose__item">
+                        <div class="why-choose__icon">♻️</div>
+                        <h3>Eco-Friendly System</h3>
+                        <p>Sustainable steel dabbas with zero plastic waste - good for you and the planet</p>
+                    </div>
+                    
+                    <div class="why-choose__item">
+                        <div class="why-choose__icon">🏠</div>
+                        <h3>Home-Style Cooking</h3>
+                        <p>Authentic recipes cooked with love - just like your mother's kitchen</p>
+                    </div>
+                    
+                    <div class="why-choose__item">
+                        <div class="why-choose__icon">🥬</div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>Locally sourced, fresh ingredients - quality you can see and taste</p>
+                    </div>
+                    
+                    <div class="why-choose__item">
+                        <div class="why-choose__icon">📞</div>
+                        <h3>24/7 Support</h3>
+                        <p>Excellent customer service - we're here whenever you need us</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What Our Customers Say</h2>
+                    <p>Real reviews from real people</p>
+                </div>
+                
+                <div class="testimonials__grid">
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <div class="testimonial__stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"The daily cooking videos are amazing! I can actually see my food being cooked. Quality is consistently excellent."</p>
+                        </div>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">PS</div>
+                            <div class="testimonial__info">
+                                <span class="testimonial__name">Priya Sharma</span>
+                                <span class="testimonial__location">HSR Layout</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <div class="testimonial__stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"Love the dabba system - no plastic waste and the food tastes just like home. Best decision ever!"</p>
+                        </div>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">RK</div>
+                            <div class="testimonial__info">
+                                <span class="testimonial__name">Rajesh Kumar</span>
+                                <span class="testimonial__location">Marathahalli</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <div class="testimonial__stars">
+                                <span>⭐⭐⭐⭐⭐</span>
+                            </div>
+                            <p>"Fresh ingredients, transparent process, and amazing customer service. Highly recommend!"</p>
+                        </div>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">AR</div>
+                            <div class="testimonial__info">
+                                <span class="testimonial__name">Anita Reddy</span>
+                                <span class="testimonial__location">Indiranagar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h2>Get Started Today</h2>
+                        <p>Ready to experience transparent, home-cooked meals? Fill out the form and we'll get in touch with you.</p>
+                        
+                        <div class="contact__details">
+                            <div class="contact__detail">
+                                <div class="contact__detail-icon">📞</div>
+                                <div class="contact__detail-info">
+                                    <span class="contact__detail-label">Phone</span>
+                                    <span class="contact__detail-value">+91 98765 43210</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__detail">
+                                <div class="contact__detail-icon">✉️</div>
+                                <div class="contact__detail-info">
+                                    <span class="contact__detail-label">Email</span>
+                                    <span class="contact__detail-value">hello@thebangaloredabba.com</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__detail">
+                                <div class="contact__detail-icon">📍</div>
+                                <div class="contact__detail-info">
+                                    <span class="contact__detail-label">Kitchen Location</span>
+                                    <span class="contact__detail-value">Koramangala, Bangalore</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact__detail">
+                                <div class="contact__detail-icon">🕒</div>
+                                <div class="contact__detail-info">
+                                    <span class="contact__detail-label">Kitchen Visits</span>
+                                    <span class="contact__detail-value">Daily 9 AM - 7 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__form-container">
+                        <form class="contact__form" id="contact-form">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Full Name *</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="phone">Phone Number *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label" for="email">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="address">Delivery Address *</label>
+                                <input type="text" class="form-control" id="address" name="address" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="meal-preference">Meal Preference</label>
+                                <select class="form-control" id="meal-preference" name="meal-preference">
+                                    <option value="">Select preference</option>
+                                    <option value="trial">Trial Pack (₹99)</option>
+                                    <option value="medium">Medium Thali (₹180)</option>
+                                    <option value="large">Large Thali (₹200)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="message">Additional Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Any specific requirements or questions..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full-width btn--lg">
+                                Send Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/a3648095-bf5e-4490-948c-ff50e0512d36.png" alt="The Bangalore Dabba">
+                        <span>The Bangalore Dabba</span>
+                    </div>
+                    <p class="footer__tagline">Your Kitchen, Our Transparency</p>
+                    <p class="footer__license">FSSAI License: XXXXXXXXXXXX</p>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Daily Tiffin</a></li>
+                        <li><a href="#">Trial Pack</a></li>
+                        <li><a href="#">Subscriptions</a></li>
+                        <li><a href="#">Kitchen Visits</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Connect With Us</h4>
+                    <div class="footer__social">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">WhatsApp</a>
+                        <a href="#" target="_blank">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 The Bangalore Dabba. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
